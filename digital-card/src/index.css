@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #121212;
+    --color-accent: #FF3B30;
+    /* Red for play button effect */
+    --font-display: 'Inter', sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-display);
+    background-color: var(--color-primary);
+    color: white;
+    overflow: hidden;
+}

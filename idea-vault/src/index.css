@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+    --color-vault-bg: #1a1a1d;
+    --color-vault-panel: #2d2d30;
+    --color-gold: #fbbf24;
+    /* Amber-400 for that premium gold feel */
+    --font-display: 'Inter', sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-display);
+    background-color: var(--color-vault-bg);
+    color: #e5e7eb;
+    /* Cool gray-200 */
+}
